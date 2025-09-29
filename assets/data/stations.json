@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Central EV Station",
+    "address": "123 Main St, Downtown",
+    "latitude": 19.0760,
+    "longitude": 72.8777,
+    "availablePoints": 3,
+    "totalPoints": 5,
+    "amenities": ["restrooms", "cafe", "parking"]
+  },
+  {
+    "id": 2,
+    "name": "Uptown Charge Point",
+    "address": "456 Elm St, Uptown",
+    "latitude": 19.0886,
+    "longitude": 72.8402,
+    "availablePoints": 2,
+    "totalPoints": 4,
+    "amenities": ["parking", "wifi"]
+  }
+]

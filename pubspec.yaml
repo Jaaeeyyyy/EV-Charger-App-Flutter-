@@ -1,0 +1,30 @@
+name: ev_charger_app
+description: EV Charging Station Finder App for Flutter Intern Assessment
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.5
+  get_storage: ^2.1.1
+  flutter_map: ^8.2.2
+  # Allow latlong2 to match flutter_map's latest requirement (>=0.9.1)
+  latlong2: ^0.9.1
+  # Align with flutter_map's dependency on http ^1.5.0
+  http: ^1.5.0
+  flutter_svg: ^1.1.6
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/stations.json
+    - assets/images/
